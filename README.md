@@ -33,6 +33,23 @@ The report consists of seven interactive pages:
 | Trends | Tracking skill demand over time and identifying emerging skills. |
 | Detailed Reports | Providing detailed, interactive data exploration. |
 
+## 📊 Dashboard Preview
+
+### 1. Overview
+![Overview](images/images/Overview.png)
+
+### 2. Salary Analysis
+![Salaries](images/images/Salaries.png)
+
+### 3. Skills Analysis
+![Skills Analysis](images/images/Skills%20analysis.png)
+
+### 4. Trends Analysis
+![Trends](images/images/Trends.png)
+
+### 5. Data Modeling
+![Data Modeling](images/images/Data%20Moddling.png)
+
 ## 🔍 Key Insights
 
 Some of the interesting findings from my analysis:
